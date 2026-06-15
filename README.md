@@ -1,10 +1,27 @@
-# Time-Molecule
-A set of ipython notebooks for calculating the quantum Floquet evolution of two (or more) qubit systems, also known as Time Molecules.
+﻿# Time-Molecule
 
-These articles provide a complete scientific description of Time Molecule:
+Quantum Floquet evolution of qubit systems (Time Molecules).
 
-https://arxiv.org/abs/2009.02722  without dissipation
+## Projects
 
-https://arxiv.org/abs/2312.10609   with dissipation
+### [deep-investigation-of-the-tm-density-matrix](deep-investigation-of-the-tm-density-matrix)
+Paper is here: https://iopscience.iop.org/article/10.1088/2058-9565/abffbc
 
-The dissipative case is described in "Time Molecule with dissipation. Concurrency analysis. For GiTHub."
+### [time-crystal-hamiltonian](time-crystal-hamiltonian)
+Time Crystal hamiltonian
+
+### [time-molecule-with-dissipation-concurrence-analysis-for-github](time-molecule-with-dissipation-concurrence-analysis-for-github)
+Time Molecule with dissipation
+
+## Project Structure
+
+```
+<project>/
+├── data/
+├── notebooks/
+├── src/
+├── models/
+└── requirements.txt
+```
+
+The `src/*.py` files are cell-marker format compatible with VS Code and Jupyter interactive mode.
